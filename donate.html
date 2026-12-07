@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make a Donation – Future Beyond Labour</title>
+<meta name="description" content="Donate to help children stay in school and out of harmful work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
+<link rel="icon" href="images/logo.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<a class="brand" href="index.html"><img src="images/logo.png" alt="" width="40" height="40">Future Beyond Labour</a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" class="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="the-challenge.html">The Challenge</a><a href="other-partners.html">Other Partners</a><a href="reference.html">Reference</a><a href="donate.html" aria-current="page" class="donate">Make a Donation</a></nav>
+</header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<div><h1>Make a donation</h1><p class="lead">Every gift helps a child stay in school and out of harmful work.</p></div>
+<img src="images/pic8.jpg" alt="Schoolchildren in uniform walking with backpacks" style="max-height:24rem"></div></section>
+
+<section class="block"><div class="wrap donate-grid">
+<form id="donate-form" novalidate>
+<fieldset><legend>Choose an amount (GH₵)</legend>
+<div class="amounts">
+<input type="radio" name="amount" id="a50" value="50"><label for="a50">50</label>
+<input type="radio" name="amount" id="a100" value="100" checked><label for="a100">100</label>
+<input type="radio" name="amount" id="a250" value="250"><label for="a250">250</label>
+<input type="radio" name="amount" id="a500" value="500"><label for="a500">500</label>
+<input type="radio" name="amount" id="a-other" value="other"><label for="a-other">Other</label>
+</div></fieldset>
+<label for="custom">Other amount (GH₵)</label>
+<input type="number" id="custom" min="1" inputmode="numeric" placeholder="Enter amount">
+<label for="freq">How often?</label>
+<select id="freq" name="freq"><option>One time</option><option>Monthly</option></select>
+<label for="name">Full name</label>
+<input type="text" id="name" name="name" autocomplete="name">
+<label for="email">Email</label>
+<input type="email" id="email" name="email" autocomplete="email">
+<label for="phone">Mobile number</label>
+<input type="tel" id="phone" name="phone" autocomplete="tel">
+<button class="button dark" type="submit">Donate</button>
+<p id="msg" class="msg" role="status"></p>
+</form>
+<div><h2>Where your gift goes</h2>
+<ul class="plain"><li>Helping children enrol in school and stay there.</li><li>Awareness sessions for families and community leaders.</li><li>Support for children at risk of hazardous work.</li></ul>
+<img src="images/pic6.jpg" alt="Children at their desks in a classroom" loading="lazy" style="border-radius:10px;margin-top:1.5rem"></div>
+</div></section>
+</main>
+<footer class="site-footer">
+<div class="foot-grid">
+<div class="foot-brand"><a class="brand" href="index.html"><img src="images/logo.png" alt="" width="40" height="40">Future Beyond Labour</a>
+<p>Our mission: To protect children from child labour in Ghana and give them the education, safety and support they need to build their own futures.</p><a class="button" href="donate.html">Make a donation</a></div>
+<nav aria-label="Footer"><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="the-challenge.html">The Challenge</a></li><li><a href="other-partners.html">Other Partners</a></li><li><a href="reference.html">Reference</a></li><li><a href="donate.html">Make a Donation</a></li></ul></nav>
+<div><h3>In partnership with</h3>
+<div class="partner-logos"><img src="images/logo.png" alt="Future Beyond Labour logo"><span aria-hidden="true">+</span><img src="images/unimac-logo.jpg" alt="UniMAC logo"></div>
+<p class="small">Future Beyond Labour works in partnership with UniMAC. See also our <a href="other-partners.html">other partners</a>.</p></div>
+<div><h3>Follow us</h3><ul><li><a href="https://facebook.com">Facebook</a></li><li><a href="https://instagram.com">Instagram</a></li><li><a href="https://twitter.com">Twitter</a></li></ul></div>
+</div>
+<div class="foot-bar"><p>Copyright © 2026, FBL GH. All rights reserved.</p></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
